@@ -8,7 +8,7 @@ The game starts with distributing pens and paper to each player. Each player wil
 2. No overlapping ships
 3. Number of ships and their sizes are the same for all players. The following is the list of ships available and their sizes:
 
-No.     Class of ship   Size 
+No.     Class of ship.  Size 
 1.      Carrier         5
 2.      Battleship.     4
 3.      Cruiser.        3 
