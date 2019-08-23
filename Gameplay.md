@@ -8,14 +8,14 @@ The game starts with distributing pens and paper to each player. Each player wil
 2. No overlapping ships
 3. Number of ships and their sizes are the same for all players. The following is the list of ships available and their sizes:
 
-No.     Class of ship.  Size 
-1.      Carrier         5
-2.      Battleship.     4
-3.      Cruiser.        3 
-4.      Submarine.      3
-5.      Destroyer.      2
+  No.     Class of ship   Size 
+  1.      Carrier         5
+  2.      Battleship      4
+  3.      Cruiser         3 
+  4.      Submarine       3
+  5.      Destroyer       2
 
-4.
+The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. 
 
 
 
