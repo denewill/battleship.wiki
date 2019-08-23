@@ -1,6 +1,15 @@
 Describe the mechanic or rules of the game. For example, what is the result of a player move, what is a legal move, and so on.
 
-Battleship is a two-player game in which each player attempts to 'sink' each opponent's 'battleship' until the player who lost all their 'battleships' loses the game. 
+Battleship is a two-player game in which each player attempts to 'sink' each opponent's 'battleship' until the player who lost all their 'battleships' loses the game. The game mainly depends on pure guesses, but some strategies can be involved in order to raise the chances of winning the game. Battleship can be played with at least 4 pieces of grid paper and pens, but digital video game versions of the original game have been developed over the years. 
+
+The game starts with distributing pens and paper to each player. Each player will have one piece of grid paper to organize their battleships and record the shots by the opponent, and another piece of grid paper to record their own shots. Rules in organizing the battleships are as follows:
+
+1. Ships are 
+2. No overlapping ships
+
+
+![Grid paper](https://en.m.wikipedia.org/wiki/File:Battleships_Paper_Game.svg)
+
 
 
 
