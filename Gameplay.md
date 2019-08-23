@@ -4,13 +4,12 @@ Battleship is a two-player game in which each player attempts to 'sink' each opp
 
 The game starts with distributing pens and paper to each player. Each player will have one piece of grid paper to organize their battleships and record the shots by the opponent, and another piece of grid paper to record their own shots. Rules in organizing the battleships are as follows:
 
-1. Ships are 
+1. Ships are to be aligned either horizontally or vertically
 2. No overlapping ships
+3. Number of ships and their sizes are the same for all players. The following is the list of ships available and their sizes:
 
 
-![Grid paper](https://en.m.wikipedia.org/wiki/File:Battleships_Paper_Game.svg)
-
-
+4. 
 
 
 
