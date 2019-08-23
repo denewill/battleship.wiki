@@ -11,4 +11,4 @@ The player in game.
 https://drive.google.com/file/d/1z2tfgMVMpqseLJ2_NNymZDj_0u6jYEr7/view?usp=sharing
 
 The player is loose in the game.
-https://drive.google.com/file/d/1GxXuM3ki_yKIIuAIqdBgwhgY-eSVtWO2/view?usp=sharing
+<img width="1280" alt="Screen Shot 2019-08-23 at 11 45 22 am" src="https://user-images.githubusercontent.com/54159897/63562614-9f07b600-c5a1-11e9-97b7-60ea2c5cf9ad.png">
