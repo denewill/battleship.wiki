@@ -1,3 +1,3 @@
-**# Welcome to our Battleship wiki!**
+# Welcome to our Battleship wiki!
 
-# This wiki was created on Friday 23/08/2019
+## This wiki was created on Friday 23/08/2019
