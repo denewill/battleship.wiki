@@ -12,7 +12,7 @@
 * Ship "destroyed" animation
 * Missile graphics and firing/sinking animation
 * Destroyed/Victory banner image and animation
-![Battleship](https://i.pinimg.com/originals/23/c9/c8/23c9c86c24cb23ff4357db43443e1245.gif)
+![the_kid](https://user-images.githubusercontent.com/54159971/63561889-e5a7e100-c59e-11e9-9239-4887e143c25c.jpg)
 
 # Sounds:
 * Splash screen sound effect
