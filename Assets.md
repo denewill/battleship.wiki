@@ -7,7 +7,7 @@
 * Ocean grid image (on top of the ocean and ship graphics)
 * Hover/select tile animation
 * Battleship creation graphics
-* Graphics for each battleship - Carrier, Battleship, Destroyer, Submarine, and Patrol Boat (actual in-game names may vary)
+* Graphics for each battleship - Carrier, Battleship, Destroyer, Submarine, and Cruiser (actual in-game names may vary)
 * Ship "damage taken" graphics and animation
 * Damaged ship graphics and animation for each ship
 * Ship "destroyed" animation
