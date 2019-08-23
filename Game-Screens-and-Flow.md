@@ -4,8 +4,9 @@ The battleship game in online it is shows like that.
 ![](https://drive.google.com/file/d/1immLwEsJAbtboWZbWYO3kv_7exbc3okT/view?usp=sharing)
 
 The player have the chance to move the ship to others location.
-/Users/chenyingjun/Desktop/Screen Shot 2019-08-23 at 11.48.33 am.png
+
+
 The player in game.
-/Users/chenyingjun/Desktop/Screen Shot 2019-08-23 at 11.51.26 am.png
+https://drive.google.com/file/d/1z2tfgMVMpqseLJ2_NNymZDj_0u6jYEr7/view?usp=sharing
+
 The player is loose in the game.
-/Users/chenyingjun/Desktop/Screen Shot 2019-08-23 at 11.45.22 am.png
