@@ -1,6 +1,7 @@
 Show the basic screens of the game and how a player can get between each. For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.
 
 The battleship game in online it is shows like that.
+![](https://drive.google.com/file/d/1Ds0ce6OHUSrdm74VSBkkQt7qnKeMPPpL/view?usp=sharing)
 https://drive.google.com/file/d/1Ds0ce6OHUSrdm74VSBkkQt7qnKeMPPpL/view?usp=sharing
 
 The player have the chance to move the ship to others location.
