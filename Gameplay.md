@@ -15,7 +15,9 @@ The game starts with distributing pens and paper to each player. Each player wil
   4.      Submarine       3
   5.      Destroyer       2
 
-The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. 
+The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. If a player is lucky, they might attack the opponent's battleship. The game goes on until one player loses all their battleships. 
+
+
 
 
 
