@@ -17,8 +17,9 @@ The game starts with distributing pens and paper to each player. Each player wil
 
 The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. If a player is lucky, they might attack the opponent's battleship. The game goes on until one player loses all their battleships. 
 
+Below is a sample of a player's grid in-game
 ![1024px-Battleship_game_board svg](https://user-images.githubusercontent.com/54159936/63651856-d3939180-c79c-11e9-9d01-99e6acec9092.png)
-Sample of a player's grid in-game
+
 
 
 
