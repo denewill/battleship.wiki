@@ -4,7 +4,7 @@ The game starts with distributing pens and paper to each player. Each player wil
 
 1. Ships are to be aligned either horizontally or vertically
 2. No overlapping ships
-3. Number of ships and their sizes are the same for all players. The following is the list of ships available and their sizes:
+3. Number of ships and their sizes are the same for all players. The following is the list of ships available and their sizes(in number of grids):
 
   No.     Class of ship   Size 
   1.      Carrier         5
@@ -13,7 +13,7 @@ The game starts with distributing pens and paper to each player. Each player wil
   4.      Submarine       3
   5.      Destroyer       2
 
-The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. If a player is lucky, they might attack the opponent's battleship. The game goes on until one player loses all their battleships. 
+The game proceeds in rounds with each player gets a turn to sink each other's battleships. This is done by announcing which grid to attack and both players marking the attack on their own grid paper. The attacking player will record their own attack in their own attack grid, while the receiving player will record in their grid with their own battleships. If a player is lucky, they might attack the opponent's battleship. Larger ships span across more grids, so more attacks are needed to sink them. The game goes on until one player loses all their battleships. 
 
 Below is a sample of a player's grid in-game:
 ![1024px-Battleship_game_board svg](https://user-images.githubusercontent.com/54159936/63651856-d3939180-c79c-11e9-9d01-99e6acec9092.png)
