@@ -1,7 +1,7 @@
 Date/Location: 30-Aug-2019 in EN310
 
 Decisions Needed
-----------------
+--------------------------
 - (D1) Which team member will create Trello board and invite other team members?
 Ying Chun
 
