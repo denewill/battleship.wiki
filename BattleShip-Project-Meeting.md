@@ -2,7 +2,7 @@ Date/Location: 30-Aug-2019 in EN310
 
 Decisions Needed
 ----------------
-- (D1) Which team member will create Trello board and invite other team members?
+- (D1) Which team member will create Trello board and invite other team members? Ying
 
 - (D2) Which team member will create Toggl team project and invite other team members (using email addresses)?
 
@@ -20,4 +20,4 @@ entire code base to identify obvious TODO, BUG or FIXME comments
 and put them down in a list?
 
 - (D8) Which team member is responsible for going through the
-entire code base to determine how much existing documentation is available and how useful it is?
+entire code base to determine how much existing documentation is available and how useful it is? Ying
