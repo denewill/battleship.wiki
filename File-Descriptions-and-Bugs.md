@@ -1,6 +1,6 @@
 **File Descriptions:**
 
-battleships main folder:
+**battleships main folder:**
 
 build.sh -> _used to build the repository on git bash_
 
@@ -10,7 +10,7 @@ contributors.text -> contains the names of the people who build the initial batt
 
 --------------------------------------------------------------------------------------------------------------------------
 
-src folder :     -> contains the .vb files used in the program
+**src folder :     -> contains the .vb files used in the program**
 
 DeploymentController.vb -> Handles user input for the Deployment phase of the game, involves selecting the ships, deploying ships, changing the direction of the ships to add, randomizing deployment, and then ending deployment
 
@@ -33,7 +33,7 @@ MenuController.vb -> The menu controller handles the drawing and user interactio
 UtilityFunctions.vb -> This includes a number of utility methods for drawing and interacting with the mouse
 
 --------------------------------------------------------------------------------------------------------------------------
-Model folder: -> contains the .vb files used in the game's logic
+**Model folder: -> contains the .vb files used in the game's logic**
 
 AIHardPlayer.vb -> class vb file for AIHardPlayer, which inherits from AIPlayer class. This AI will know directions of  when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed, it will shoot the other way. If ship is still not destroyed, then the AI knows that it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
@@ -69,13 +69,13 @@ TileView.vb -> enumerator for visible values for a given tile
 
 --------------------------------------------------------------------------------------------------------------------------
 
-Resources folder: -> contains all the fonts, images, sounds, and animations used in the game
+**Resources folder: -> contains all the fonts, images, sounds, and animations used in the game**
 
 highscores.txt -> contains all the highscores saved from previous games
 
 --------------------------------------------------------------------------------------------------------------------------
 
-bin and Debug folder: -> output directory after the game has been compiled and built
+**bin and Debug folder: -> output directory after the game has been compiled and built**
 
 --------------------------------------------------------------------------------------------------------------------------
 
