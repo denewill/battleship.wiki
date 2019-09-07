@@ -67,11 +67,17 @@ Tile.vb -> class vb file for tiles. Tile knows its location on the grid, if it i
 
 TileView.vb -> enumerator for visible values for a given tile
 
+--------------------------------------------------------------------------------------------------------------------------
 
+Resources folder: -> contains all the fonts, images, sounds, and animations used in the game
 
+highscores.txt -> contains all the highscores saved from previous games
 
+--------------------------------------------------------------------------------------------------------------------------
 
+bin and Debug folder: -> output directory after the game has been compiled and built
 
+--------------------------------------------------------------------------------------------------------------------------
 
 **Bugs found:**
 1. Cursor was not accurate in the ship placement page but is accurate on the randomize button, and the position change button can only be changed via buttons (solution idea: check UtilityFunctions file)
