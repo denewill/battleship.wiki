@@ -81,10 +81,10 @@ highscores.txt -> contains all the highscores saved from previous games
 
 **Bugs found:**
 1. Cursor was not accurate in the ship placement page but is accurate on the randomize button, and the position change button can only be changed via buttons (solution idea: check DeploymentController file, added - FIELD_TOP to DoDeployClick function)
-2. High scores are not updated after the game ends (solution idea: check HighScoreController file)
+2. High scores are not updated after the game ends (solution idea: check HighScoreController file, added SaveScores function at the end of the file)
 
 --------------------------------------------------------------------------------------------------------------------------
 
 **Missing files:**
 
-1. siren.wav file is missing, 
+1. siren.wav file is missing (solution idea: downloaded a siren.wav file, added it into the resources folder, and added it into the project resources)
