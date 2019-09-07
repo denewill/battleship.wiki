@@ -8,6 +8,7 @@ run.sh -> _used to run the repository on git bash_
 
 contributors.text -> contains the names of the people who build the initial battleships program
 
+--------------------------------------------------------------------------------------------------------------------------
 
 src folder :     -> contains the .vb files used in the program
 
@@ -31,6 +32,42 @@ MenuController.vb -> The menu controller handles the drawing and user interactio
 
 UtilityFunctions.vb -> This includes a number of utility methods for drawing and interacting with the mouse
 
+--------------------------------------------------------------------------------------------------------------------------
+Model folder: -> contains the .vb files used in the game's logic
+
+AIHardPlayer.vb -> class vb file for AIHardPlayer, which inherits from AIPlayer class. This AI will know directions of  when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed, it will shoot the other way. If ship is still not destroyed, then the AI knows that it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+
+AIMediumPlayer.vb -> class vb file for AIMediumPlayer, which inherits from AIPlayer class. The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+
+AIOption.vb -> enumerator for different AI levels
+
+AIPlayer.vb -> class vb file for AIPlayer, which inherits from Player class. It can randomly deploy ships. It also has the functionality to generate coordinates and shoot at tiles
+
+AttackResult.vb -> class vb file for AttackResult, which gives the result after a shot has been made
+
+BattleShipsGame.vb -> class vb file for BattleShipsGame, which controls a large part of the game. It will add the two players to the game and make sure that both players' ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if player ships are destroyed
+
+Direction.vb -> enumerator for the directions a ship can be oriented
+
+ISeaGrid.vb -> interface vb file for ISeaGrid, which is a read only interface of a Grid. This allows each player to see and attack their opponents grid
+
+Player.vb -> class vb file for Player. Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attack
+
+ResultOfAttack.vb -> enumerators for the result of an attack
+
+SeaGrid.vb -> class vb file for SeaGrid, which is the grid upon which the ships are deployed. The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to  mask the position of the ships
+
+SeaGridAdapter.vb -> class vb file for SeaGridAdapter which allows for the change in a sea grid view. Whenever a ship is presented, it changes the view into a sea tile instead of a ship tile
+
+Ship.vb -> class vb file for ships. Ship has all the details about itself. For example the ship name, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed
+
+ShipName.vb -> enumerator for names of all the ships in the game
+
+Tile.vb -> class vb file for tiles. Tile knows its location on the grid, if it is a ship and if it has been shot before
+
+TileView.vb -> enumerator for visible values for a given tile
+
+
 
 
 
@@ -40,5 +77,6 @@ UtilityFunctions.vb -> This includes a number of utility methods for drawing and
 1. Cursor was not accurate in the ship placement page but is accurate on the randomize button, and the position change button can only be changed via buttons (solution idea: check UtilityFunctions file)
 2. High scores are not updated after the game ends (solution idea: check HighScoreController file)
 
+--------------------------------------------------------------------------------------------------------------------------
 
 **Missing files:**
