@@ -85,6 +85,12 @@ highscores.txt -> contains all the highscores saved from previous games
 
 --------------------------------------------------------------------------------------------------------------------------
 
+**How much code has been documented**
+
+There have 26 page code have been converted form VB code to c# code, within the "battleships/src/" file and "battleships/src/Model/" file. Those code are work properly when it is VB code in windows system. Therefore, it should be work when the VB code converted to the C# code. In our group we have using the online tool to help us to convert the code. There have no problem between the conversation. For now, all the code are work properly as the C# code. By the way, the C# language is much harder than VB.net. That is because VB distinguishes program blocks in text mode, that is much more easy to read the code. The C# language need some more coding skill for reading the code.
+
+--------------------------------------------------------------------------------------------------------------------------
+
 **Missing files:**
 
 1. siren.wav file is missing (solution idea: downloaded a siren.wav file, added it into the resources folder, and added it into the project resources)
