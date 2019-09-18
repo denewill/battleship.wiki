@@ -10,62 +10,62 @@ contributors.text -> contains the names of the people who build the initial batt
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**src folder :     -> contains the .vb files used in the program**
+**src folder :     -> contains the .cs files converted from .vb files used in the program**
 
-DeploymentController.vb -> Handles user input for the Deployment phase of the game, involves selecting the ships, deploying ships, changing the direction of the ships to add, randomizing deployment, and then ending deployment
+DeploymentController.cs -> Handles user input for the Deployment phase of the game, involves selecting the ships, deploying ships, changing the direction of the ships to add, randomizing deployment, and then ending deployment
 
-DiscoveryController.vb -> Handles the battle phase
+DiscoveryController.cs -> Handles the battle phase
 
-EndingGameController.vb -> Manages interactions at the end of the game
+EndingGameController.cs -> Manages interactions at the end of the game
 
-GameController.vb -> Responsible for controlling the game, managing user input, and displaying the current state of the game
+GameController.cs -> Responsible for controlling the game, managing user input, and displaying the current state of the game
 
-GameLogic.vb -> Main program file, opens a new graphics window, loads resources, plays music, and keeps the game in a loop as long as the player does not quit. If player quits, it stops the music, frees the resources used, and ends the game.
+GameLogic.cs -> Main program file, opens a new graphics window, loads resources, plays music, and keeps the game in a loop as long as the player does not quit. If player quits, it stops the music, frees the resources used, and ends the game.
 
-GameResources.vb -> Loads resources, fonts, images, sound effects, background music, loading and ending screens, intro sequences, and messages
+GameResources.cs -> Loads resources, fonts, images, sound effects, background music, loading and ending screens, intro sequences, and messages
 
-GameState.vb -> represent the state of the Battleships game play. This is used to control the actions and view displayed to the player
+GameState.cs -> represent the state of the Battleships game play. This is used to control the actions and view displayed to the player
 
-HighScoreController.vb -> Controls displaying, collecting, and saving high score data into a file
+HighScoreController.cs -> Controls displaying, collecting, and saving high score data into a file
 
-MenuController.vb -> The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu
+MenuController.cs -> The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu
 
-UtilityFunctions.vb -> This includes a number of utility methods for drawing and interacting with the mouse
+UtilityFunctions.cs -> This includes a number of utility methods for drawing and interacting with the mouse
 
 --------------------------------------------------------------------------------------------------------------------------
-**Model folder: -> contains the .vb files used in the game's logic**
+**Model folder: -> contains the .cs files converted from .vb files used in the game's logic**
 
-AIHardPlayer.vb -> class vb file for AIHardPlayer, which inherits from AIPlayer class. This AI will know directions of  when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed, it will shoot the other way. If ship is still not destroyed, then the AI knows that it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+AIHardPlayer.cs -> class vb file for AIHardPlayer, which inherits from AIPlayer class. This AI will know directions of  when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed, it will shoot the other way. If ship is still not destroyed, then the AI knows that it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
-AIMediumPlayer.vb -> class vb file for AIMediumPlayer, which inherits from AIPlayer class. The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+AIMediumPlayer.cs -> class vb file for AIMediumPlayer, which inherits from AIPlayer class. The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
 
-AIOption.vb -> enumerator for different AI levels
+AIOption.cs -> enumerator for different AI levels
 
-AIPlayer.vb -> class vb file for AIPlayer, which inherits from Player class. It can randomly deploy ships. It also has the functionality to generate coordinates and shoot at tiles
+AIPlayer.cs -> class vb file for AIPlayer, which inherits from Player class. It can randomly deploy ships. It also has the functionality to generate coordinates and shoot at tiles
 
-AttackResult.vb -> class vb file for AttackResult, which gives the result after a shot has been made
+AttackResult.cs -> class vb file for AttackResult, which gives the result after a shot has been made
 
-BattleShipsGame.vb -> class vb file for BattleShipsGame, which controls a large part of the game. It will add the two players to the game and make sure that both players' ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if player ships are destroyed
+BattleShipsGame.cs -> class vb file for BattleShipsGame, which controls a large part of the game. It will add the two players to the game and make sure that both players' ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if player ships are destroyed
 
-Direction.vb -> enumerator for the directions a ship can be oriented
+Direction.cs -> enumerator for the directions a ship can be oriented
 
-ISeaGrid.vb -> interface vb file for ISeaGrid, which is a read only interface of a Grid. This allows each player to see and attack their opponents grid
+ISeaGrid.cs -> interface vb file for ISeaGrid, which is a read only interface of a Grid. This allows each player to see and attack their opponents grid
 
-Player.vb -> class vb file for Player. Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attack
+Player.cs -> class vb file for Player. Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attack
 
-ResultOfAttack.vb -> enumerators for the result of an attack
+ResultOfAttack.cs -> enumerators for the result of an attack
 
-SeaGrid.vb -> class vb file for SeaGrid, which is the grid upon which the ships are deployed. The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to  mask the position of the ships
+SeaGrid.cs -> class vb file for SeaGrid, which is the grid upon which the ships are deployed. The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to  mask the position of the ships
 
-SeaGridAdapter.vb -> class vb file for SeaGridAdapter which allows for the change in a sea grid view. Whenever a ship is presented, it changes the view into a sea tile instead of a ship tile
+SeaGridAdapter.cs -> class vb file for SeaGridAdapter which allows for the change in a sea grid view. Whenever a ship is presented, it changes the view into a sea tile instead of a ship tile
 
-Ship.vb -> class vb file for ships. Ship has all the details about itself. For example the ship name, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed
+Ship.cs -> class vb file for ships. Ship has all the details about itself. For example the ship name, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed
 
-ShipName.vb -> enumerator for names of all the ships in the game
+ShipName.cs -> enumerator for names of all the ships in the game
 
-Tile.vb -> class vb file for tiles. Tile knows its location on the grid, if it is a ship and if it has been shot before
+Tile.cs -> class vb file for tiles. Tile knows its location on the grid, if it is a ship and if it has been shot before
 
-TileView.vb -> enumerator for visible values for a given tile
+TileView.cs -> enumerator for visible values for a given tile
 
 --------------------------------------------------------------------------------------------------------------------------
 
