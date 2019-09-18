@@ -87,7 +87,7 @@ highscores.txt -> contains all the highscores saved from previous games
 
 **How much code has been documented:**
 
-There have 26 page code have been converted form VB code to c# code, within the "battleships/src/" file and "battleships/src/Model/" file. Those code are work properly when it is VB code in windows system. Therefore, it should be work when the VB code converted to the C# code. In our group we have using the online tool to help us to convert the code. There have no problem between the conversation. For now, all the code are work properly as the C# code. By the way, the C# language is much harder than VB.net. That is because VB distinguishes program blocks in text mode, that is much more easy to read the code. The C# language need some more coding skill for reading the code.
+There are 26 files of code that have been converted from VB code to c# code; all located within the "battleships/src/" folder and "battleships/src/Model/" folder. The code works properly when it is written in VB in windows system. Therefore, it should also work when the VB code converted to the C# code. Our group have used an online tool to convert the code. There are no problems between the conversion. As of now, all codes are working properly while written in C#. Additionally, C# is much harder to understand than VB.net. This is because VB distinguishes program blocks in text mode, which is much easier to read than C#. The C# language needs more coding skills in order to understand the code.
 
 --------------------------------------------------------------------------------------------------------------------------
 
